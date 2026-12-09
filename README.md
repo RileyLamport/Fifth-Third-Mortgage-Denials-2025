@@ -1,7 +1,7 @@
 # Predicting Mortgage Denials at Fifth Third Bank
 
 **Champion vs. challenger: logistic regression vs. random forest**
-Riley Lamport · IS 8036 Survey of Machine Learning and AI · Final Project · December 2026
+Riley Lamport · December 2026
 
 ## Question
 
